@@ -1,0 +1,65 @@
+:root {
+    /* Colors */
+    --color-background: #F8F7F4;
+    --color-surface: #FFFFFF;
+    --color-primary: #202020;
+    --color-secondary: #70706C;
+    --color-border: #E3E2DE;
+    --color-accent: #C6D9B5;
+    --color-focus: #54764A;
+
+    /* Typography */
+    --font-family: "Manrope", Arial, sans-serif;
+
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+
+    --font-size-xs: 12px;
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 18px;
+    --font-size-xl: 24px;
+
+    --line-height-tight: 1.15;
+    --line-height-normal: 1.6;
+    --line-height-relaxed: 1.8;
+
+    /* Spacing */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 32px;
+    --space-xl: 48px;
+    --space-2xl: 64px;
+    --space-3xl: 80px;
+    --space-4xl: 100px;
+
+    /* Layout */
+    --container-width: 1200px;
+    --container-padding: 32px;
+    --header-height: 60px;
+
+    /* Logo */
+    --logo-header-width: 240px;
+    --logo-footer-width: 200px;
+
+    /* Border radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
+    --radius-full: 999px;
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+    --transition-slow: 400ms ease;
+
+    /* Z-index */
+    --z-header: 100;
+    --z-overlay: 200;
+    --z-skip-link: 300;
+}

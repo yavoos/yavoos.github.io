@@ -1,0 +1,64 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: fit-content;
+    min-height: 48px;
+
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+
+    border: 1px solid transparent;
+    border-radius: var(--radius-full);
+
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--line-height-tight);
+
+    transition:
+        background-color var(--transition-normal),
+        color var(--transition-normal),
+        border-color var(--transition-normal),
+        transform var(--transition-normal);
+}
+
+
+/* Primary variant */
+
+.button-primary {
+    color: var(--color-surface);
+    background-color: var(--color-primary);
+}
+
+
+/* Secondary variant */
+
+.button-secondary {
+    color: var(--color-primary);
+    background-color: transparent;
+    border-color: var(--color-border);
+}
+
+
+/* Hover states */
+
+@media (hover: hover) {
+    .button-primary:hover {
+        background-color: #404040;
+        transform: translateY(-3px);
+    }
+
+    .button-secondary:hover {
+        background-color: var(--color-surface);
+        border-color: var(--color-primary);
+        transform: translateY(-3px);
+    }
+}
+
+
+/* Active state */
+
+.button:active {
+    transform: translateY(0);
+}

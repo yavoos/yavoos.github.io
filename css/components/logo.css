@@ -1,0 +1,54 @@
+.logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex-shrink: 0;
+    min-width: 0;
+}
+
+.logo-image {
+    display: block;
+    height: auto;
+
+    object-fit: contain;
+    object-position: left center;
+}
+
+.logo--header .logo-image {
+    width: var(--logo-header-width);
+    max-height: 64px;
+}
+
+.logo--footer .logo-image {
+    width: var(--logo-footer-width);
+    max-height: 64px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .logo--header .logo-image {
+        width: 110px;
+        max-height: 44px;
+    }
+
+    .logo--footer .logo-image {
+        width: 100px;
+        max-height: 44px;
+    }
+}
+
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .logo--header .logo-image {
+        width: 100px;
+    }
+
+    .logo--footer .logo-image {
+        width: 90px;
+    }
+}

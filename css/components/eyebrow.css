@@ -1,0 +1,22 @@
+.eyebrow {
+    display: block;
+
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-bold);
+
+    line-height: var(--line-height-normal);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: var(--color-secondary);
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .eyebrow {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+}

@@ -1,0 +1,41 @@
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+
+    margin-inline: auto;
+    padding-inline: var(--container-padding);
+}
+
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    :root {
+        --container-padding: 28px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    :root {
+        --container-padding: 24px;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding-left: var(--container-padding);
+        padding-right: var(--container-padding);
+    }
+}
+
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    :root {
+        --container-padding: 20px;
+    }
+}

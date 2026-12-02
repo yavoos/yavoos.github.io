@@ -1,0 +1,68 @@
+
+/* Support actions */
+
+.support-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.detail-support .support-actions a {
+    text-decoration: none;
+}
+
+.detail-support .button-primary {
+    color: var(--color-surface);
+}
+
+.detail-support .button-secondary {
+    color: var(--color-primary);
+}
+
+
+/* Support email */
+
+.detail-support .support-email {
+    margin-top: 24px;
+
+    font-size: 14px;
+
+    overflow-wrap: anywhere;
+}
+
+.support-email a {
+    color: var(--color-primary);
+    text-underline-offset: 4px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .support-actions {
+        margin-top: 24px;
+    }
+
+    .detail-support .support-email {
+        font-size: 13px;
+        margin-top: 20px;
+    }
+}
+
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .support-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .support-actions .button {
+        width: 100%;
+        justify-content: space-between;
+    }
+}

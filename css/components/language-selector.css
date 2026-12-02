@@ -1,0 +1,112 @@
+
+/* Language selector */
+
+.language-selector {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-block: 12px 32px;
+}
+
+
+/* Language icon */
+
+.language-selector-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: var(--color-secondary);
+}
+
+.language-selector-icon svg {
+    display: block;
+
+    width: 20px;
+    height: 20px;
+}
+
+
+/* Language dropdown */
+
+.language-select {
+    appearance: none;
+
+    width: 240px;
+    max-width: 100%;
+
+    min-height: 48px;
+
+    padding: 12px 44px 12px 20px;
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+
+    background-color: transparent;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2370706C' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+
+    font-family: var(--font-family);
+    font-size: 14px;
+    font-weight: var(--font-weight-medium);
+
+    color: var(--color-primary);
+
+    cursor: pointer;
+
+    transition: border-color var(--transition-normal);
+}
+
+.language-select:hover {
+    border-color: var(--color-secondary);
+}
+
+.language-select:focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 4px;
+}
+
+.language-select option {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .language-selector {
+        gap: 10px;
+
+        margin-block: 8px 24px;
+    }
+
+    .language-select {
+        width: 210px;
+
+        min-height: 44px;
+
+        font-size: 13px;
+    }
+
+    .language-selector-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+}
+
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .language-select {
+        width: 190px;
+    }
+}

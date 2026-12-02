@@ -1,0 +1,32 @@
+.projects {
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-4xl);
+}
+
+.projects .project-card + .project-card {
+    margin-top: var(--space-lg);
+}
+
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .projects {
+        padding-top: var(--space-lg);
+        padding-bottom: var(--space-3xl);
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .projects {
+        padding-top: var(--space-md);
+        padding-bottom: var(--space-2xl);
+    }
+
+    .projects .project-card + .project-card {
+        margin-top: var(--space-md);
+    }
+}

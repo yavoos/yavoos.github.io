@@ -1,0 +1,270 @@
+
+/* Base project card */
+
+.project-card {
+    --project-background: var(--color-surface);
+    --project-title-color: var(--color-primary);
+    --project-text-color: var(--color-secondary);
+    --project-status-color: var(--color-accent);
+
+    display: grid;
+    grid-template-columns: 45% 55%;
+
+    overflow: hidden;
+    border-radius: var(--radius-xl);
+
+    background-color: var(--project-background);
+}
+
+
+/* Clickable project card */
+
+.project-card--link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.project-card--link:focus-visible {
+    outline: 2px solid var(--project-title-color);
+    outline-offset: 5px;
+}
+
+
+/* Project content */
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    min-width: 0;
+    padding: var(--space-xl);
+}
+
+.project-content .eyebrow {
+    color: var(--project-title-color);
+    margin-bottom: var(--space-md);
+}
+
+.project-content h3 {
+    font-size: clamp(36px, 4vw, 58px);
+    font-weight: var(--font-weight-extrabold);
+
+    line-height: var(--line-height-tight);
+    letter-spacing: -0.04em;
+
+    color: var(--project-title-color);
+    margin-bottom: var(--space-md);
+}
+
+.project-content p {
+    max-width: 400px;
+
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-relaxed);
+
+    color: var(--project-text-color);
+    margin-bottom: var(--space-lg);
+}
+
+
+/* Project actions */
+
+.project-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 16px;
+}
+
+
+/* Project status */
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+
+    gap: var(--space-xs);
+    padding: 10px 18px;
+
+    border: 1px solid currentColor;
+    border-radius: var(--radius-full);
+
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+
+    color: var(--project-title-color);
+}
+
+.project-status::before {
+    content: "";
+
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+    border-radius: 50%;
+
+    background-color: var(--project-status-color);
+}
+
+
+/* Explore project link */
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 14px;
+    font-weight: var(--font-weight-semibold);
+
+    color: var(--project-title-color);
+}
+
+.project-link span {
+    transition: transform var(--transition-normal);
+}
+
+
+/* Project visual */
+
+.project-visual {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.project-visual img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 350ms ease;
+}
+
+
+/* Hover interactions */
+
+@media (hover: hover) and (pointer: fine) {
+    .project-card--link:hover .project-visual img {
+        transform: scale(1.025);
+    }
+
+    .project-card--link:hover .project-link span {
+        transform: translate(3px, -3px);
+    }
+}
+
+
+/* Tombi's World theme */
+
+.project-card--tombi {
+    --project-background: #E1E9D7;
+    --project-title-color: #354B2E;
+    --project-text-color: #53654B;
+    --project-status-color: #719363;
+}
+
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .project-content {
+        padding: var(--space-lg);
+    }
+
+    .project-content h3 {
+        font-size: 40px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .project-card {
+        grid-template-columns: 1fr;
+        border-radius: var(--radius-lg);
+    }
+
+    .project-content {
+        padding: var(--space-lg);
+    }
+
+    .project-content h3 {
+        font-size: 30px;
+    }
+
+    .project-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .project-actions {
+        gap: 12px;
+    }
+
+    .project-link {
+        font-size: 13px;
+    }
+
+    .project-visual {
+        aspect-ratio: 1024 / 500;
+    }
+
+    .project-visual img {
+        object-fit: contain;
+    }
+}
+
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .project-content {
+        padding: var(--space-md);
+    }
+
+    .project-content h3 {
+        font-size: 28px;
+    }
+
+    .project-content p {
+        font-size: 14px;
+    }
+
+    .project-status {
+        padding: 8px 12px;
+    }
+
+    .project-link {
+        font-size: 12px;
+    }
+}
+
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .project-visual img,
+    .project-link span {
+        transition: none;
+    }
+
+    .project-card--link:hover .project-visual img,
+    .project-card--link:hover .project-link span {
+        transform: none;
+    }
+}
